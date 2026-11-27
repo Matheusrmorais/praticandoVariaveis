@@ -23,6 +23,14 @@ public class Variavel {
         double media = (nota1 + nota2 + nota3) / 3;
         System.out.println("Media: " + media);
 
+        //Convertendo celsius para Fahrenheit
+
+        int celsius = 20;
+        double fahrenheit = (celsius * 9 / 5) + 32;
+
+        System.out.println("A temperatura em graus Fahrenheit é: " + fahrenheit);
+
+
 
     }
 }
